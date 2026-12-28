@@ -20,67 +20,66 @@
 </head>
 
 <body>
+    <a href="#main" class="skip">Skip to content</a>
     <!-- Navbar -->
     <header class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">JS<span>.</span></a>
-            <ul class="nav-links">
+        <div class="nav-container" role="navigation" aria-label="Main">
+            <a href="#home" class="logo"><strong>JS</strong> Jitendra Swami</a>
+            <ul class="nav-links" id="menu">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#build">What I Do</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#projects">Works</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="Jitendra_Swami_Resume.pdf" target="_blank">Resume</a></li>
 
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="nav-actions">
                 <button id="theme-toggle" aria-label="Toggle Theme">
-                    <i class="fa-solid fa-moon"></i>
+                    ☀
                 </button>
-                <button class="mobile-menu-btn" aria-label="Open Menu">
-                    <i class="fa-solid fa-bars"></i>
+                <button class="mobile-menu-btn" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false">
+                    ☰
                 </button>
             </div>
         </div>
     </header>
 
-    <main>
+    <nav id="rail" aria-label="Section progress">
+        <button aria-label="Previous section">↑</button>
+        <div></div>
+        <button aria-label="Next section">↓</button>
+    </nav>
+    <div id="brackets" aria-hidden="true" hidden></div>
+    <main id="main">
         <!-- Hero Section -->
         <section id="home" class="hero section-padding">
-            <div class="hero-content fade-in-up">
-                <p class="greeting">Hi there, I am</p>
-                <h1 class="name">Jitendra Swami</h1>
-                <h2 class="title">I'm a <span id="typing-text"></span><span class="cursor">_</span></h2>
+            <div class="hero-content">
+                <div class="meta"><span>B.Tech Computer Science · BKBIET</span><small>India · <time></time> IST</small></div>
+                <h1 class="name">Jitendra <span>Swami</span></h1>
+                <h2 class="title"><span id="typing-text">Software Developer</span><span class="cursor">_</span></h2>
                 <p class="description">
                     Professional Software Developer with a strong foundation in C++ and Java. I specialize in building
                     robust, scalable applications and solving complex problems with clean code.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#projects" class="btn btn-primary">View My Work →</a>
                     <a href="#contact" class="btn btn-outline">Contact Me</a>
-                    <a href="Jitendra_resume.pdf" class="btn btn-download" download="Jitendra_resume.pdf" target="_blank" aria-label="Download Resume"><i
+                    <a href="Jitendra_Swami_Resume.pdf" class="btn btn-download" download="Jitendra_Swami_Resume.pdf" target="_blank" aria-label="Download Resume"><i
                             class="fa-solid fa-file-arrow-down"></i> Resume</a>
                 </div>
-                <div class="social-links-hero">
-                    <a href="https://github.com/Jitendra7867" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-brands fa-github"></i></a>
-                    <a href="http://www.linkedin.com/in/jitendra-swami78" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://leetcode.com/u/Jitendraswami/" target="_blank" rel="noopener noreferrer"><i
-                            class="fa-solid fa-code"></i></a>
                 </div>
-            </div>
-            <div class="hero-image-wrapper fade-in-up delayed">
-                <img src="hero_avatar.png" alt="Jitendra Swami - Developer Avatar" class="hero-image">
-                <div class="glow-effect"></div>
-            </div>
-        </section>
+            </section>
 
+        <div class="ticker"><div>C++ · Java · Python · MySQL · Git · Jupyter · Linux · </div></div>
         <!-- About Section -->
         <section id="about" class="about section-padding">
-            <div class="container reveal">
+            <div class="container">
                 <h2 class="section-title">About Me</h2>
                 <div class="about-content">
-                    <div class="about-text">
+                    <div class="about-text"><p class="greeting">Hi there, I am Jitendra Swami.</p>
                         <p>I am a passionate software developer with strong skills in C++, Java, and creative
                             problem-solving. Currently, I am a 3rd-year B.Tech Computer Science student at BKBIET,
                             focusing on mastering Core Concepts and tackling real-world projects.</p>
@@ -88,26 +87,36 @@
                             Data Structures & Algorithms expertise. My ultimate goal is to build highly scalable
                             software and crack FAANG-level interviews.</p>
 
-                        <div class="stats-cards">
-                            <div class="stat-card">
-                                <i class="fa-solid fa-graduation-cap"></i>
-                                <h3>Education</h3>
-                                <p>B.Tech CS (3rd Year)<br>BKBIET</p>
-                            </div>
-                            <div class="stat-card">
-                                <i class="fa-solid fa-trophy"></i>
-                                <h3>Achievements</h3>
-                                <p>200+ LeetCode <br>DSA Enthusiast</p>
-                            </div>
-                        </div>
+
+                    <div class="social-links-hero">
+                    <a aria-label="GitHub" href="https://github.com/Jitendra7867" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a aria-label="LinkedIn" href="http://www.linkedin.com/in/jitendra-swami78" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a aria-label="LeetCode" href="https://leetcode.com/u/Jitendraswami/" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-solid fa-code"></i></a>
+                </div>
                     </div>
+
                 </div>
             </div>
         </section>
 
+        <section id="build">
+            <h2 class="section-title">What I build.</h2>
+            <div class="columns">
+                <article><h3>Learning tools</h3><p>DSA Portal visualizes algorithms.</p><details><summary>Technologies</summary>HTML, CSS and JavaScript</details></article>
+                <article><h3>Data applications</h3><p>My data cleaning app processes spreadsheets. My movie recommender finds films with similar descriptions.</p><details><summary>Technologies</summary>Python, Streamlit, FastAPI and TF-IDF</details></article>
+                <article><h3>Language models</h3><p>My projects explore next-word prediction and answering questions about video transcripts.</p><details><summary>Technologies</summary>TensorFlow, Keras and vector embeddings</details></article>
+            </div>
+        </section>
+        <section id="approach">
+            <h2 class="section-title">How I approach problems.</h2>
+            <p class="lead">I start with the data. For movie recommendations, that means comparing descriptions. For questions about a video, it means finding the right passage in a transcript.</p>
+        </section>
         <!-- Skills Section -->
         <section id="skills" class="skills section-padding">
-            <div class="container reveal">
+            <div class="container">
                 <h2 class="section-title">My Skills</h2>
                 <div class="skills-grid">
                     <div class="skill-category">
@@ -133,26 +142,11 @@
                             <div class="skill-tag"><img
                                     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
                                     alt="CSS3"><span>CSS3</span></div>
-                            <div class="skill-tag"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-                                    alt="JavaScript"><span>JavaScript</span></div>
-                            <div class="skill-tag"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-                                    alt="React"><span>React</span></div>
                         </div>
                     </div>
                     <div class="skill-category">
-                        <h3><i class="fa-solid fa-server"></i> Backend & DB</h3>
+                        <h3><i class="fa-solid fa-server"></i> Database</h3>
                         <div class="skill-tags">
-                            <div class="skill-tag"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
-                                    alt="Spring Boot"><span>Spring Boot</span></div>
-                            <div class="skill-tag"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
-                                    alt="Node.js"><span>Node.js</span></div>
-                            <div class="skill-tag"><img
-                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
-                                    alt="MongoDB"><span>MongoDB</span></div>
                             <div class="skill-tag"><img
                                     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
                                     alt="MySQL"><span>MySQL</span></div>
@@ -193,56 +187,15 @@
 
         <!-- Projects Section -->
         <section id="projects" class="projects section-padding">
-            <div class="container reveal">
+            <div class="container">
                 <h2 class="section-title">Featured Projects</h2>
+                <div class="filters" hidden>
+                    <input type="search" aria-label="Search projects" placeholder="Search projects">
+                    <select aria-label="Filter by technology"><option value="">All technologies</option></select>
+                    <button type="button">Reset</button>
+                    <output aria-live="polite"></output>
+                </div>
                 <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card">
-                        <div class="project-img-placeholder">
-                            <i class="fa-solid fa-robot"></i>
-                        </div>
-                        <div class="project-info">
-                            <h3>AI Resume Screener</h3>
-                            <p>An AI-based system that analyzes candidate resumes and provides intelligent feedback and
-                                ranking based on job descriptions.</p>
-                            <div class="project-tech">
-                                <span>Python</span>
-                                <span>JavaScript</span>
-                                <span>CSS</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://resume-analyzer-1-7s8l.onrender.com" target="_blank" class="btn-sm"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                                <a href="https://github.com/Jitendra7867/Resume-Analyzer" target="_blank"
-                                    class="btn-sm outline"><i class="fa-brands fa-github"></i> Code</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <div class="project-img-placeholder">
-                            <i class="fa-solid fa-code-branch"></i>
-                        </div>
-                        <div class="project-info">
-                            <h3>DSA Portal</h3>
-                            <p>A comprehensive educational platform for learning Data Structures and Algorithms with
-                                interactive features and study resources.</p>
-                            <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://dsa-portal-xi.vercel.app/" target="_blank" class="btn-sm"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                                <a href="https://github.com/Jitendra7867/DSA-Portal" target="_blank"
-                                    class="btn-sm outline"><i class="fa-brands fa-github"></i> Code</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
                     <div class="project-card">
                         <div class="project-img-placeholder">
                             <i class="fa-solid fa-database"></i>
@@ -262,7 +215,58 @@
                         </div>
                     </div>
 
-                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>AI Resume Screener</h3>
+                            <p>An AI-based system that analyzes candidate resumes and provides intelligent feedback and
+                                ranking based on job descriptions.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>JavaScript</span>
+                                <span>CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://resume-analyzer-1-7s8l.onrender.com" target="_blank" rel="noopener" class="btn-sm"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                                <span title="https://github.com/Jitendra7867/Resume-Analyzer">Code unavailable</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>DSA Portal</h3>
+                            <p>A comprehensive educational platform for learning Data Structures and Algorithms with
+                                interactive features and study resources.</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://dsa-portal-xi.vercel.app/" target="_blank" rel="noopener" class="btn-sm"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                                <a href="https://github.com/Jitendra7867/DSA-Portal" target="_blank"
+                                    class="btn-sm outline"><i class="fa-brands fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img-placeholder"><i class="fa-solid fa-table"></i></div>
+                        <div class="project-info">
+                            <h3>Data Cleaning</h3>
+                            <p>Clean and process tabular data from CSV and Excel files in Streamlit.</p>
+                            <div class="project-tech"><span>Python</span><span>Streamlit</span></div>
+                            <div class="project-links"><a href="https://github.com/Jitendra7867/Data-Cleaning" target="_blank">GitHub ↗</a></div>
+                        </div>
+                    </div>
                     <div class="project-card">
                         <div class="project-img-placeholder">
                             <i class="fa-solid fa-film"></i>
@@ -282,7 +286,6 @@
                         </div>
                     </div>
 
-                    <!-- Project 5 -->
                     <div class="project-card">
                         <div class="project-img-placeholder">
                             <i class="fa-solid fa-keyboard"></i>
@@ -302,15 +305,91 @@
                         </div>
                     </div>
 
-                </div>
+                <div class="project-card">
+                        <div class="project-img-placeholder"><i class="fa-solid fa-hashtag"></i></div>
+                        <div class="project-info">
+                            <h3>MNIST Digit Classification</h3>
+                            <p>Compare a perceptron, a fully connected network and a convolutional network on handwritten digits.</p>
+                            <div class="project-tech"><span>TensorFlow</span><span>Keras</span></div>
+                            <div class="project-links"><a href="https://github.com/Jitendra7867/MNIST-CNN" target="_blank">GitHub ↗</a></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img-placeholder"><i class="fa-solid fa-code"></i></div>
+                        <div class="project-info">
+                            <h3>DSA Practice</h3>
+                            <p>C++ implementations of data structure and algorithm problems, including arrays and search.</p>
+                            <div class="project-tech"><span>C++</span></div>
+                            <div class="project-links"><a href="https://github.com/Jitendra7867/DSA-Problem" target="_blank">GitHub ↗</a></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img-placeholder"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="project-info">
+                            <h3>GDP and Life Satisfaction</h3>
+                            <p>Explore the relationship between GDP per capita and life satisfaction with linear regression.</p>
+                            <div class="project-tech"><span>Python</span></div>
+                            <div class="project-links"><a href="https://github.com/Jitendra7867/ModelTrainng" target="_blank">GitHub ↗</a></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img-placeholder"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="project-info">
+                            <h3>Perceptron Examples</h3>
+                            <p>Binary classification and an AND gate implemented with perceptrons.</p>
+                            <div class="project-tech"><span>Python</span></div>
+                            <div class="project-links"><a href="https://github.com/Jitendra7867/perceptron" target="_blank">GitHub ↗</a></div>
+                        </div>
+                    </div>
+                    </div>
+                <a class="archive" href="https://github.com/Jitendra7867?tab=repositories" target="_blank">All repositories on GitHub ↗</a>
+
             </div>
         </section>
 
 
 
+        <section id="education">
+            <h2 class="section-title">Education &amp; achievements.</h2>
+            <div class="stats-cards">
+                            <div class="stat-card">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <h3>Education</h3>
+                                <p>B.Tech CS (3rd Year)<br>BKBIET</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fa-solid fa-trophy"></i>
+                                <h3>Achievements</h3>
+                                <p>200+ LeetCode <br>DSA Enthusiast</p>
+                            </div>
+                        </div>
+            <a class="archive" href="Jitendra_Swami_Resume.pdf" download>Download my résumé ↓</a>
+        </section>
+        <section id="process">
+            <h2 class="section-title">From video to answer.</h2>
+            <ol class="columns">
+                <li><h3>Transcribe</h3>My RAG project extracts audio from video and turns speech into text.</li>
+                <li><h3>Retrieve</h3>Vector embeddings make it possible to search the transcript by meaning.</li>
+                <li><h3>Answer</h3>A language model uses the relevant passages to answer the question.</li>
+            </ol>
+            <a class="archive" href="https://github.com/Jitendra7867/RAG-Based-System">Explore the code ↗</a>
+        </section>
+        <section id="focus">
+            <h2 class="section-title">What I’m studying now.</h2>
+            <p class="lead">I’m working on data structures and algorithms in C++, including arrays and search, as part of my interview preparation.</p>
+            <a class="archive" href="https://github.com/Jitendra7867/DSA-Problem">See my practice problems ↗</a>
+        </section>
+        <section id="strengths">
+            <h2 class="section-title">What I bring.</h2>
+            <div class="columns">
+                <article><h3>Problem solving</h3>Practice with C++, Java and core computer science concepts.</article>
+                <article><h3>Visual explanations</h3>Interactive tools for exploring algorithms and machine learning.</article>
+                <article><h3>Model comparison</h3>Experiments comparing three neural network architectures on handwritten digits.</article>
+            </div>
+        </section>
         <!-- Contact Section -->
         <section id="contact" class="contact section-padding">
-            <div class="container reveal">
+            <div class="container">
                 <h2 class="section-title">Get In Touch</h2>
                 <div class="contact-content">
                     <div class="contact-info">
@@ -325,13 +404,13 @@
                     </div>
                     <form id="contact-form" class="contact-form">
                         <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <input type="text" id="name" name="name" aria-label="Your Name" placeholder="Your Name" required>
                         </div>
                         <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <input type="email" id="email" name="email" aria-label="Your Email" placeholder="Your Email" required>
                         </div>
                         <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message"
+                            <textarea id="message" name="message" rows="5" aria-label="Your Message" placeholder="Your Message"
                                 required></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary submit-btn">Send Message <i
@@ -343,15 +422,15 @@
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer id="footer">
         <div class="footer-container">
             <p>&copy; 2026 Jitendra Swami. All rights reserved.</p>
-            <div class="footer-socials">
-                <a href="https://github.com/Jitendra7867" target="_blank" rel="noopener"><i
+            <a href="#home">Back to top ↑</a><div class="footer-socials">
+                <a aria-label="GitHub" href="https://github.com/Jitendra7867" target="_blank" rel="noopener"><i
                         class="fa-brands fa-github"></i></a>
-                <a href="http://www.linkedin.com/in/jitendra-swami78" target="_blank" rel="noopener"><i
+                <a aria-label="LinkedIn" href="http://www.linkedin.com/in/jitendra-swami78" target="_blank" rel="noopener"><i
                         class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://leetcode.com/u/Jitendraswami/" target="_blank" rel="noopener"><i
+                <a aria-label="LeetCode" href="https://leetcode.com/u/Jitendraswami/" target="_blank" rel="noopener"><i
                         class="fa-solid fa-code"></i></a>
             </div>
         </div>
